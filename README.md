@@ -6,7 +6,8 @@
 
 **销售说「18 日应该能上线」，项目负责人却说「本期不做」。给客户的回复怎么写？**
 
-<img src="docs/stack.svg" width="490" alt="Next.js 16 · React 19 · FastAPI · 488 tests">
+<img src="docs/stack.svg" width="490" alt="Next.js 16 · React 19 · FastAPI · 488 tests"><br>
+<sub>项目更新于 2026-12-28 20:09（北京时间）</sub>
 
 **[核对两条原话 ↗](https://soosdsgzc.github.io/youju/)** · [工作流程](#工作流程) · [产品复盘](https://github.com/soosdsgzc/soosdsgzc/blob/main/projects/youju.md)<br>
 [技术实现](#技术实现) · [快速开始](#快速开始) · [下载单文件演示](https://github.com/soosdsgzc/youju/raw/refs/heads/main/index.html)
