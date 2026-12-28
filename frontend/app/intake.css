@@ -1,0 +1,245 @@
+.files.page {
+  --width: 744px;
+  padding-top: 40px;
+}
+.files .intro {
+  margin-bottom: 28px;
+}
+.files .eyebrow-bar {
+  min-height: 32px;
+}
+.recent.link {
+  color: var(--copy);
+  gap: 6px;
+  font-size: 13px;
+}
+.file-list {
+  border-top: 1px solid var(--line);
+}
+.file-row {
+  border-bottom: 1px solid var(--line);
+  align-items: center;
+  gap: 24px;
+  min-height: 108px;
+  padding: 20px 4px;
+  transition:
+    background-color 0.15s,
+    border-color 0.15s;
+  display: flex;
+}
+.file-row.dragging {
+  box-shadow: inset 0 0 0 1.5px var(--brand);
+  background: #fdf9f5;
+  border-radius: 8px;
+}
+.file-row:has(input:focus-visible) {
+  box-shadow: inset 0 0 0 1.5px var(--brand);
+  background: #fdf9f5;
+  border-radius: 8px;
+}
+.file-info {
+  flex: 1;
+  min-width: 0;
+}
+.file-title,
+.file-list .file-info p {
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 16px;
+  display: flex;
+}
+.file-title {
+  min-height: 32px;
+}
+.file-info h3 {
+  font-size: 17px;
+  font-weight: 500;
+}
+.file-list .file-info p {
+  color: var(--muted);
+  margin-top: 2px;
+  font-size: 14px;
+  line-height: 1.6;
+}
+.filename {
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  max-width: min(45%, 25ch);
+  color: var(--copy);
+  display: block;
+  overflow: hidden;
+}
+.file-info .link {
+  gap: 4px;
+  min-height: 32px;
+  font-size: 13px;
+}
+.file-info .link svg {
+  width: 14px;
+}
+.file-notes.notes {
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 20px;
+  min-height: 36px;
+  margin: 12px 0 0;
+  font-size: 13px;
+  display: flex;
+}
+.file-notes .link {
+  font-size: inherit;
+}
+.drop-issue {
+  color: var(--brand);
+  margin-top: 12px;
+}
+.paper {
+  flex: none;
+  width: 44px;
+  height: auto;
+}
+.file-button {
+  min-width: 120px;
+  position: relative;
+  overflow: hidden;
+}
+.file-button input {
+  opacity: 0;
+  cursor: pointer;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  inset: 0;
+}
+.file-button input::file-selector-button {
+  cursor: pointer;
+}
+.privacy,
+.privacy span,
+.intake-actions,
+.controls,
+.page-controls {
+  align-items: center;
+  gap: 12px;
+  display: flex;
+}
+.privacy,
+.controls {
+  justify-content: space-between;
+}
+.privacy {
+  color: var(--muted);
+  margin-top: 4px;
+  font-size: 13px;
+}
+.privacy span:last-child {
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.intake-actions {
+  flex-wrap: wrap;
+  margin-top: 28px;
+}
+.intake-actions .primary,
+.controls .primary {
+  min-width: 144px;
+  margin-left: auto;
+}
+.preview-brief {
+  border: 1px solid var(--line);
+  background: var(--soft);
+  color: var(--copy);
+  border-radius: 12px;
+  align-items: center;
+  gap: 8px 16px;
+  margin-top: 32px;
+  padding: 14px 18px;
+  font-size: 14px;
+  display: flex;
+}
+.preview-brief > span,
+.preview-brief strong {
+  color: var(--brand);
+  white-space: nowrap;
+  align-items: center;
+  gap: 6px;
+  font-weight: 500;
+  display: inline-flex;
+}
+.preview-brief strong {
+  margin-left: auto;
+}
+.preview-brief:hover {
+  border-color: #d9c7b8;
+}
+.preview-brief:hover strong {
+  text-underline-offset: 4px;
+  text-decoration: underline;
+}
+.page-start {
+  outline: none;
+  width: 0;
+  height: 0;
+  scroll-margin-top: 16px;
+  display: block;
+}
+.page-controls {
+  font-variant-numeric: tabular-nums;
+  color: var(--muted);
+  justify-content: center;
+  margin-top: 16px;
+  font-size: 13px;
+}
+.controls {
+  flex-wrap: wrap;
+  margin-top: 28px;
+}
+.uncertain {
+  color: var(--copy);
+  border-left: 2px solid #df956c;
+  margin: 24px 0;
+  padding: 4px 0 4px 16px;
+}
+.waiting p,
+.restoring {
+  color: var(--copy);
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+  display: flex;
+}
+.waiting .secondary {
+  margin: 24px 0 12px;
+}
+.waiting .spin {
+  color: var(--brand);
+}
+.waiting .analysis-time {
+  font-variant-numeric: tabular-nums;
+  color: var(--muted);
+  white-space: nowrap;
+  font-size: 13.5px;
+}
+.pulse-track {
+  background: #f0ece7;
+  border-radius: 4px;
+  height: 2px;
+  margin: 0 0 32px;
+  overflow: hidden;
+}
+.pulse-track:after {
+  content: "";
+  background: var(--accent);
+  width: 36%;
+  height: 100%;
+  animation: 2.2s ease-in-out infinite alternate slide;
+  display: block;
+}
+@keyframes slide {
+  0% {
+    transform: translate(-45%);
+  }
+  to {
+    transform: translate(205%);
+  }
+}

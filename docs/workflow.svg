@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 704" width="1200" height="704" role="img" aria-labelledby="title desc">
+<title id="title">有据如何核对一次群聊</title>
+<desc id="desc">把四项任务和六条消息按编号对照。销售承诺和项目负责人冲突，只能起草更正回复。三条任务建议由人决定，全部处理后可以导出七列表和变更说明。撤销会重新锁住导出。</desc>
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path fill="#967969" d="M0 0 10 5 0 10Z"/></marker>
+  <style>
+   text{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;fill:#2c2420}
+   .big{font-weight:680;font-size:34px}.mid{font-weight:650;font-size:25px}
+   .std{font-size:20px;fill:#534b46}.small{font-size:18px;fill:#73655c}
+   .idx{font-size:18px;font-weight:620;fill:#a64520;letter-spacing:1px}
+   .arrow{fill:none;stroke:#967969;stroke-width:2.5;marker-end:url(#a);stroke-linejoin:round}
+   .box{fill:white;stroke:#e5dcd3;stroke-width:1.5}
+  </style>
+</defs>
+<rect width="1200" height="704" rx="28" fill="#faf7f2"/>
+<g transform="translate(40 41)">
+ <g stroke="#bd5527" stroke-linecap="round" stroke-width="5"><path d="M0 7v9M10 0v23M20 4v15M30 8v7"/></g>
+ <text x="49" y="23" class="big">群里说了，任务表就要改吗？</text>
+ <text x="1116" y="20" class="idx" text-anchor="end">NOEMA　/　有据</text>
+</g>
+<text x="40" y="104" class="std">承诺有冲突，先找原话。安排有变动，再逐项确认。</text>
+<path d="M40 132H1160" stroke="#dfd4c9"/>
+<rect x="40" y="198" width="258" height="334" rx="20" fill="#2d2521"/>
+<text x="65" y="242" class="mid" style="fill:#fff">对照两份资料</text>
+<g transform="translate(65 278)">
+  <g stroke="#eaa680" stroke-width="2" fill="none" stroke-linejoin="round"><rect width="28" height="25" rx="4"/><path d="M0 8h28M0 16h28M10 8v17"/></g>
+  <text x="44" y="21" class="mid" style="fill:white;font-size:22px">4 项任务</text>
+  <text x="0" y="62" class="small" style="fill:#edddd2">原负责人、日期与进展</text>
+</g>
+<path d="M65 368H273" stroke="#5c4c44"/>
+<g transform="translate(65 397)">
+  <path d="M4 0H24Q28 0 28 4V16Q28 20 24 20H10L3 26V20Q0 20 0 16V4Q0 0 4 0ZM6 7H22M6 13H16" stroke="#eaa680" stroke-width="2" fill="none"/>
+  <text x="44" y="21" class="mid" style="fill:white;font-size:22px">6 条消息</text>
+  <text x="0" y="62" class="small" style="fill:#edddd2">发言人、时间与原话</text>
+  <text x="0" y="101" class="small" style="fill:#f7b98f">按任务编号对齐</text>
+</g>
+<path d="M298 365H329V252H359" class="arrow"/>
+<path d="M329 365V485H359" class="arrow"/>
+<circle cx="329" cy="365" r="5" fill="#967969"/>
+<rect x="367" y="161" width="399" height="183" rx="19" class="box"/>
+<text class="idx" x="393" y="197">风险　/　W-02</text>
+<text class="mid" x="393" y="239">邀请审批，18 日能上线吗？</text>
+<text class="std" x="393" y="282">销售　「应该能赶上」</text>
+<text class="std" x="393" y="315">项目负责人　「本期依然不做」</text>
+<path d="M766 252H818" class="arrow"/>
+<rect x="826" y="161" width="334" height="183" rx="19" fill="#feeee1" stroke="#eccfb9"/>
+<text class="idx" x="852" y="197">对照原话 B-02、B-03</text>
+<text class="mid" x="852" y="239">保留原排期</text>
+<text class="std" x="852" y="282">起草更正回复，交给销售核对。</text>
+<text class="std" x="852" y="315">由人决定是否发送。</text>
+<rect x="367" y="376" width="399" height="228" rx="19" class="box"/>
+<text class="idx" x="393" y="412">变更　/　W-01、W-03</text>
+<text class="mid" x="393" y="454">3 条建议，逐条处理</text>
+<text class="std" x="393" y="495">交接改期　林川 → 周宁，19 日交付</text>
+<text class="std" x="393" y="530">开发进展　自测通过，仍待客服核对</text>
+<text class="std" x="393" y="565">链接核查　记录核查结果</text>
+<path d="M766 485H818" class="arrow"/>
+<rect x="826" y="376" width="334" height="228" rx="19" fill="#eff5ee" stroke="#d5e3d5"/>
+<text class="idx" x="852" y="412" style="fill:#306347">确认、修改、暂缓或否决</text>
+<text class="mid" x="852" y="454">还有待处理项吗？</text>
+<text class="std" x="852" y="495">有　只预览汇报草稿</text>
+<text class="std" x="852" y="530">无　导出七列 CSV 和变更说明</text>
+<text class="small" x="852" y="570" style="fill:#306347">暂缓和否决保留表内原值。</text>
+<path d="M989 604V646H567V613" class="arrow" stroke-dasharray="5 5"/>
+<rect x="675" y="628" width="224" height="36" rx="18" fill="#faf7f2"/>
+<text class="small" x="787" y="652" text-anchor="middle">撤销决定后重新核对</text>
+</svg>

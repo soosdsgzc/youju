@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="34" viewBox="0 0 520 34" role="img" aria-label="Next.js 16 · React 19 · FastAPI · 488 tests">
+<g font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600" text-anchor="middle" fill="white">
+<rect width="128" height="34" rx="8" fill="#2b2421"/><text x="64" y="22.5">Next.js 16</text>
+<rect x="136" width="118" height="34" rx="8" fill="#245978"/><text x="195" y="22.5">React 19</text>
+<rect x="262" width="119" height="34" rx="8" fill="#156754"/><text x="321.5" y="22.5">FastAPI</text>
+<rect x="389" width="131" height="34" rx="8" fill="#a64420"/><text x="454.5" y="22.5">488 tests</text>
+</g>
+</svg>

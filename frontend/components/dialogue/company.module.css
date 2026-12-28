@@ -1,0 +1,669 @@
+.surface {
+  --line: var(--hair);
+  color: var(--ink);
+  font-size: 14px;
+  line-height: 1.65;
+  text-align: left;
+  min-width: 0;
+  overflow-wrap: anywhere;
+  outline: none;
+}
+.surface .toolbar,
+.surface .section,
+.surface .actions,
+.surface .view,
+.surface .row,
+.surface .protocol,
+.surface .search,
+.surface .download,
+.surface .manageKit,
+.surface .foot,
+.surface .confirm {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.toolbar,
+.section,
+.confirm {
+  justify-content: space-between;
+}
+.surface .toolbar {
+  margin: -4px 0 14px;
+  gap: 4px;
+}
+.surface .view,
+.surface .protocol {
+  padding: 3px;
+  background: var(--fog);
+  border-radius: 10px;
+  gap: 2px;
+}
+.surface .view button,
+.surface .protocol button {
+  min-height: 34px;
+  padding: 0 13px;
+  font-size: 13px;
+  color: var(--mute);
+  border-radius: 8px;
+  white-space: nowrap;
+  gap: 6px;
+}
+.surface .view button[aria-pressed="true"],
+.surface .protocol button[aria-pressed="true"] {
+  color: var(--ink);
+  background: #fff;
+  box-shadow:
+    0 1px 3px #22130716,
+    0 0 0 1px #372c1e09;
+}
+.view span {
+  background: var(--mark);
+  color: var(--brand);
+  padding: 0 5px;
+  min-width: 18px;
+  font-size: 11px;
+  border-radius: 6px;
+}
+.surface .section {
+  margin-block: 14px;
+}
+.surface .section > button {
+  flex-shrink: 0;
+}
+.surface .section > div {
+  min-width: 0;
+}
+.surface .section h3,
+.surface .creation h3,
+.surface .review h3 {
+  font-size: 18px;
+}
+.surface .hint,
+.surface .start p,
+.surface .confirm p,
+.surface .details p {
+  font-size: 14px;
+  color: var(--copy);
+  margin: 9px 0 14px;
+  max-width: 38em;
+  line-height: 1.8;
+}
+.surface .actions {
+  margin-top: 18px;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.surface .download {
+  display: inline-flex;
+  font-size: 13px;
+  color: var(--copy);
+  text-decoration: none;
+  font-weight: 500;
+  gap: 6px;
+  min-height: 38px;
+  white-space: nowrap;
+}
+.surface .download:hover {
+  color: var(--brand);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.surface .manageKit {
+  margin-top: 16px;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+}
+.surface .foot {
+  margin-top: 22px;
+  color: var(--mute);
+  font-size: 12px;
+  gap: 7px;
+  border-top: 1px solid var(--line);
+  padding-top: 15px;
+}
+.surface .foot svg {
+  color: var(--green);
+}
+.surface .start {
+  padding: 16px 0 8px;
+}
+.surface .start h3 {
+  font-size: 20px;
+  margin: 14px 0 8px;
+}
+.surface .start p {
+  max-width: 32em;
+  margin-bottom: 22px;
+}
+.symbol {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  width: 37px;
+  height: 37px;
+  border-radius: 10px;
+  color: var(--green);
+  background: #e9f2ed;
+}
+.start .symbol {
+  width: 46px;
+  height: 46px;
+  color: var(--brand);
+  background: var(--warm);
+  border: 1px solid var(--mark);
+  border-radius: 13px;
+}
+.surface .creation {
+  display: block;
+}
+.surface .creation label,
+.surface .creation legend {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--copy);
+}
+.surface .creation > label {
+  display: block;
+  margin-top: 21px;
+}
+.surface .creation > input,
+.surface .search {
+  width: 100%;
+  border-radius: 10px;
+  border: 1px solid #ded7d0;
+  background: #fff;
+  padding: 0 12px;
+  color: var(--ink);
+  font: inherit;
+  box-shadow: none;
+  min-height: 44px;
+  margin-top: 7px;
+}
+.surface .creation > input:focus-visible,
+.surface .search:focus-within,
+.choice:has(:focus-visible) {
+  outline: 2px solid var(--brand);
+  outline-offset: 2px;
+}
+.surface .search {
+  flex-direction: row;
+  gap: 9px;
+  margin: 4px 0 12px;
+  color: var(--mute);
+}
+.surface .search input {
+  min-width: 0;
+  flex: 1;
+  min-height: 40px;
+  border: 0;
+  outline: 0;
+  box-shadow: none;
+  padding: 0;
+  color: var(--ink);
+  font: inherit;
+  background: transparent;
+}
+.surface .search button {
+  font-size: 13px;
+}
+.surface .creation fieldset {
+  border: 0;
+  padding: 0;
+  margin: 18px 0 10px;
+  min-width: 0;
+}
+.surface .choices {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 7px;
+}
+.surface .choice {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  position: relative;
+  gap: 8px;
+  min-height: 80px;
+  cursor: pointer;
+  padding: 10px 14px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+}
+.surface .choice:has(:checked) {
+  border-color: var(--action);
+  color: var(--ink);
+  background: var(--soft);
+}
+.surface .choice input {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  cursor: pointer;
+}
+.tick {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+}
+.surface .notice,
+.surface .alert,
+.surface .confirm {
+  padding: 10px 13px;
+  background: #eef6f1;
+  border-radius: 9px;
+  color: var(--green);
+  font-size: 13px;
+  margin-block: 12px;
+}
+.surface .alert,
+.surface .confirm {
+  background: var(--warm);
+  color: var(--brand);
+}
+.surface .alert button {
+  margin-left: 10px;
+  text-decoration: underline;
+}
+.surface .confirm p {
+  margin: 0;
+  font-size: 13px;
+}
+.surface .protocol {
+  margin-block: 17px 14px;
+}
+.surface .protocol button {
+  flex: 1;
+  min-height: 36px;
+}
+.surface .code,
+.surface .review {
+  border: 1px solid var(--line);
+  background: var(--soft);
+  border-radius: 12px;
+  padding: 14px;
+}
+.surface .code {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 3px 12px;
+  align-items: center;
+}
+.surface .code small {
+  grid-area: 1 / 1;
+}
+.surface .code > button {
+  grid-area: 1 / 2 / 3 / 3;
+}
+.surface .code > div {
+  grid-column: 1 / -1;
+}
+.surface .code code,
+.surface .details code {
+  display: block;
+  min-width: 0;
+  font-size: 12px;
+  color: var(--copy);
+  overflow-wrap: anywhere;
+  word-break: normal;
+  white-space: pre-wrap;
+}
+.surface .details {
+  margin-top: 12px;
+  font-size: 13px;
+}
+.surface .details summary::before {
+  content: none;
+}
+.surface .details summary::-webkit-details-marker {
+  display: none;
+}
+.surface .details[open] summary svg {
+  transform: rotate(90deg);
+}
+.surface .details summary {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  list-style: none;
+  color: var(--copy);
+  cursor: pointer;
+  padding: 8px 0;
+}
+.surface .details p {
+  font-size: 13px;
+  margin-block: 6px;
+}
+.surface .details code {
+  margin-bottom: 10px;
+}
+.surface .rows li + li {
+  border-top: 1px solid var(--line);
+}
+.surface .rows .row {
+  padding: 15px 6px;
+  border-radius: 10px;
+  text-align: left;
+  width: 100%;
+  justify-content: flex-start;
+}
+.surface .row:hover,
+.surface .row:focus-visible {
+  background: var(--soft);
+}
+.row > svg {
+  color: var(--faint);
+}
+.surface .row .info {
+  display: grid;
+  gap: 3px;
+  min-width: 0;
+  flex: 1;
+  overflow-wrap: anywhere;
+  font-weight: 400;
+}
+.surface .info b {
+  font-size: 15px;
+}
+.surface .info span + span {
+  color: var(--copy);
+  font-size: 13px;
+}
+.surface .info em {
+  display: inline-block;
+  margin-left: 8px;
+  color: var(--brand);
+  font-size: 11px;
+  background: var(--mark);
+  border-radius: 4px;
+  padding: 1px 5px;
+  vertical-align: 2px;
+}
+.surface .used,
+.surface .new {
+  font-size: 12px;
+  white-space: nowrap;
+  color: var(--mute);
+}
+.surface .new {
+  color: var(--green);
+}
+.surface .review dl {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 9px 20px;
+  margin-top: 14px;
+}
+.surface .review dt {
+  color: var(--mute);
+}
+.surface .review dd {
+  min-width: 0;
+}
+.surface .review + .hint {
+  margin-top: 15px;
+}
+@media (max-width: 709px) {
+  .surface .view button,
+  .surface .protocol button {
+    min-height: 38px;
+    padding-inline: 11px;
+  }
+  .surface .creation > input,
+  .surface .search input {
+    font-size: 16px;
+  }
+  .surface .code {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 7px;
+  }
+  .surface .rows .row {
+    gap: 9px;
+    padding-inline: 1px;
+  }
+  .surface .start h3 {
+    font-size: 18px;
+  }
+  .surface .choice {
+    font-size: 13px;
+    padding: 8px;
+  }
+  .surface .choices {
+    gap: 6px;
+  }
+  .surface .confirm {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+  .surface .actions {
+    gap: 9px 12px;
+  }
+  .surface .foot {
+    margin-top: 16px;
+    padding-top: 13px;
+  }
+}
+@media (max-width: 352px) {
+  .surface .choices {
+    grid-template-columns: 1fr;
+    gap: 7px;
+  }
+  .surface .choice {
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    min-height: 44px;
+    padding-inline: 12px;
+  }
+  .surface .choice .tick {
+    top: auto;
+    right: 12px;
+  }
+}
+@media (max-width: 410px) {
+  .surface .view button {
+    font-size: 12px;
+    padding-inline: 8px;
+  }
+  .surface .view span {
+    max-width: 40px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .surface .row .symbol {
+    display: none;
+  }
+  .surface .section {
+    gap: 6px;
+  }
+  .surface .code,
+  .surface .review {
+    padding: 11px;
+  }
+  .surface .actions button {
+    padding-inline: 12px;
+    font-size: 13px;
+  }
+}
+
+.consent {
+  overflow-wrap: anywhere;
+}
+.consent strong {
+  display: block;
+  margin: 13px 0;
+  padding: 13px 14px;
+  background: var(--soft);
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+}
+.consent p {
+  line-height: 1.8;
+}
+
+.inlineHeading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  min-width: 0;
+  flex: 1;
+}
+.inlineHeading b {
+  font-size: 16px;
+}
+.inlineHeading span {
+  color: var(--mute);
+  font-size: 13px;
+}
+.inlineHeading .createInline {
+  margin-left: auto;
+}
+.inlineHeading a {
+  margin-left: auto;
+  color: var(--copy);
+  font-size: 13px;
+  text-decoration: none;
+}
+.inlineHeading a:hover {
+  color: var(--brand);
+}
+.inline.surface .toolbar {
+  margin-bottom: 18px;
+  gap: 10px;
+}
+.inline.surface .start {
+  min-height: 310px;
+  justify-content: center;
+  padding: 46px 26px;
+}
+.inline.surface .start p {
+  max-width: 29em;
+}
+.inline.surface .row {
+  padding: 17px 14px;
+}
+.inline.surface .section h3 {
+  font-size: 16px;
+}
+.inline.surface .foot {
+  margin-top: 24px;
+}
+.inline.surface .creation,
+.inline.surface .details {
+  max-width: 680px;
+}
+@media (max-width: 540px) {
+  .inlineHeading {
+    gap: 4px 8px;
+  }
+  .inlineHeading b {
+    font-size: 14px;
+  }
+  .inlineHeading span {
+    font-size: 12px;
+  }
+  .inline.surface .start {
+    min-height: 0;
+    padding: 32px 12px;
+  }
+  .inline.surface .row {
+    padding: 13px 0;
+  }
+  .inline.surface .toolbar {
+    gap: 3px;
+  }
+}
+
+.surface .filters,
+.surface .batchRow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.surface .filters {
+  margin-top: 11px;
+  gap: 3px;
+  border-bottom: 1px solid var(--hair);
+}
+.surface .filters button {
+  color: var(--mute);
+  font-size: 13px;
+  min-height: 40px;
+  padding: 0 15px;
+  margin-bottom: -1px;
+  border-bottom: 2px solid transparent;
+}
+.surface .filters button[aria-pressed="true"] {
+  color: var(--ink);
+  font-weight: 600;
+  border-color: var(--ink);
+}
+.surface .batchRow .row {
+  flex: 1;
+  min-width: 0;
+}
+.surface .batchAccess,
+.surface .manageBatch {
+  display: inline-flex;
+  align-items: center;
+  flex: none;
+  min-width: 44px;
+  min-height: 40px;
+  justify-content: center;
+  border-radius: 9px;
+  gap: 6px;
+  font-size: 13px;
+  color: var(--copy);
+  padding: 0 11px;
+}
+.surface .batchAccess {
+  border: 1px solid var(--hair);
+}
+.surface .manageBatch {
+  margin-top: 12px;
+  color: var(--brand);
+}
+.surface .batchAccess:hover,
+.surface .manageBatch:hover,
+.surface .filters button:hover {
+  color: var(--brand);
+  background: var(--warm);
+}
+@media (max-width: 670px) {
+  .surface .filters button,
+  .surface .batchAccess,
+  .surface .manageBatch {
+    min-height: 44px;
+  }
+  .surface .batchRow {
+    gap: 6px;
+  }
+  .surface .batchAccess {
+    padding: 0 9px;
+  }
+  .surface .batchAccess svg {
+    display: none;
+  }
+  .surface .batchRow .row > svg {
+    display: none;
+  }
+  .surface .batchRow .row .symbol {
+    display: none;
+  }
+}
+@media (max-width: 370px) {
+  .surface .batchRow .row {
+    gap: 4px;
+  }
+}
